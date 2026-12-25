@@ -1,0 +1,16 @@
+# Excluded from the GitHub archive snapshot (2026-12-24):
+# - .venv: local Python environment (442MB)
+# - repos/: third-party clones (ToolMaze code has no licence; ToolBench-X)
+# - data/: ToolMaze dataset files (re-downloadable; binary/bulky)
+# - *.pdf: generated binaries (source .md included)
+# - mock episode dumps (bulky, regenerable)
+.venv/
+repos/
+data/
+__pycache__/
+*.pyc
+*.pdf
+results/**/episodes_mock.jsonl
+results/**/manifest_mock.json
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

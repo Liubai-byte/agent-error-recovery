@@ -1,0 +1,27 @@
+{
+  "spent_cny_est": 0.015708,
+  "cap_cny": 1.0,
+  "balance_before": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "25.11",
+        "granted_balance": "0.00",
+        "topped_up_balance": "25.11"
+      }
+    ]
+  },
+  "balance_after": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "25.11",
+        "granted_balance": "0.00",
+        "topped_up_balance": "25.11"
+      }
+    ]
+  },
+  "utc": "2026-12-24T12:24:42.410018+00:00"
+}

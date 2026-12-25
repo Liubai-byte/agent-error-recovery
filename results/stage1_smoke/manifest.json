@@ -1,0 +1,102 @@
+{
+  "seed": 20261224,
+  "units": [
+    "C2_task_001_P1",
+    "C2_task_001_P2",
+    "C2_task_001_P3",
+    "C2_task_001_P4",
+    "C2_task_002_P3"
+  ],
+  "configs": [
+    "Base",
+    "D",
+    "D+R",
+    "D+V"
+  ],
+  "selection_rule": "C2_task_001 across P1-P4 (paired) + C2_task_002_P3; order shuffled seed 20261224",
+  "planned": [
+    {
+      "instance_id": "C2_task_002_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_001_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_001_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_001_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_001_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_001_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_001_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_002_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_001_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_001_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_002_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_001_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_001_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_001_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_001_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_001_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_002_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_001_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_001_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_001_P1",
+      "config": "D+V"
+    }
+  ],
+  "budget_cap_cny": 3.0,
+  "mock": false,
+  "created_utc": "2026-12-24T10:55:00.110904+00:00"
+}

@@ -1,0 +1,1037 @@
+{
+  "seed": 20261224,
+  "base_tasks": [
+    "C2_task_014",
+    "C2_task_004",
+    "C2_task_007",
+    "C2_task_006",
+    "C2_task_003",
+    "C2_task_013",
+    "C2_task_005",
+    "C2_task_018",
+    "C2_task_008",
+    "C2_task_021"
+  ],
+  "modes": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "configs": [
+    "Base",
+    "D",
+    "R",
+    "V",
+    "D+R",
+    "D+V"
+  ],
+  "units": [
+    "C2_task_014_P1",
+    "C2_task_014_P2",
+    "C2_task_014_P3",
+    "C2_task_014_P4",
+    "C2_task_004_P1",
+    "C2_task_004_P2",
+    "C2_task_004_P3",
+    "C2_task_004_P4",
+    "C2_task_007_P1",
+    "C2_task_007_P2",
+    "C2_task_007_P3",
+    "C2_task_007_P4",
+    "C2_task_006_P1",
+    "C2_task_006_P2",
+    "C2_task_006_P3",
+    "C2_task_006_P4",
+    "C2_task_003_P1",
+    "C2_task_003_P2",
+    "C2_task_003_P3",
+    "C2_task_003_P4",
+    "C2_task_013_P1",
+    "C2_task_013_P2",
+    "C2_task_013_P3",
+    "C2_task_013_P4",
+    "C2_task_005_P1",
+    "C2_task_005_P2",
+    "C2_task_005_P3",
+    "C2_task_005_P4",
+    "C2_task_018_P1",
+    "C2_task_018_P2",
+    "C2_task_018_P3",
+    "C2_task_018_P4",
+    "C2_task_008_P1",
+    "C2_task_008_P2",
+    "C2_task_008_P3",
+    "C2_task_008_P4",
+    "C2_task_021_P1",
+    "C2_task_021_P2",
+    "C2_task_021_P3",
+    "C2_task_021_P4"
+  ],
+  "selection_rule": "10 C2 base tasks round-robin corruption_type, excl smoke 001/002; x P1-P4; order shuffled seed 20261224",
+  "planned": [
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_003_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_013_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_005_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_008_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_008_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_004_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_007_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_005_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_003_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_003_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_004_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_005_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_008_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_006_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_018_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_007_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_007_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_021_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_013_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_014_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_004_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_021_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_018_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_018_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_021_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_006_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_014_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_007_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_005_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_013_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_008_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_021_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_003_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_004_P1",
+      "config": "D+V"
+    }
+  ],
+  "budget_cap_cny": 5.0,
+  "mock": false,
+  "created_utc": "2026-12-24T11:10:56.313273+00:00"
+}

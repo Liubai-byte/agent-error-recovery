@@ -1,0 +1,94 @@
+{
+  "spent_cny_est": 0.148261,
+  "episodes": 20,
+  "events": [
+    {
+      "event": "balance_before",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "27.39",
+            "granted_balance": "0.00",
+            "topped_up_balance": "27.39"
+          }
+        ]
+      },
+      "utc": "2026-12-24T10:54:49.124724+00:00"
+    },
+    {
+      "event": "api_error",
+      "status": 400,
+      "instance_id": "C2_task_002_P3",
+      "config": "D+V"
+    },
+    {
+      "event": "balance_after",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "27.39",
+            "granted_balance": "0.00",
+            "topped_up_balance": "27.39"
+          }
+        ]
+      },
+      "utc": "2026-12-24T10:54:53.984225+00:00"
+    },
+    {
+      "event": "balance_before",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "27.39",
+            "granted_balance": "0.00",
+            "topped_up_balance": "27.39"
+          }
+        ]
+      },
+      "utc": "2026-12-24T10:55:00.928516+00:00"
+    },
+    {
+      "event": "balance_after",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "27.39",
+            "granted_balance": "0.00",
+            "topped_up_balance": "27.39"
+          }
+        ]
+      },
+      "utc": "2026-12-24T10:58:05.515290+00:00"
+    }
+  ],
+  "balance_before": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "27.39",
+        "granted_balance": "0.00",
+        "topped_up_balance": "27.39"
+      }
+    ]
+  },
+  "balance_after": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "27.39",
+        "granted_balance": "0.00",
+        "topped_up_balance": "27.39"
+      }
+    ]
+  }
+}

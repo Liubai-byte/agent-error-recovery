@@ -1,0 +1,58 @@
+{
+  "spent_cny_est": 2.346584,
+  "episodes": 240,
+  "events": [
+    {
+      "event": "balance_before",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "27.25",
+            "granted_balance": "0.00",
+            "topped_up_balance": "27.25"
+          }
+        ]
+      },
+      "utc": "2026-12-24T11:10:57.017430+00:00"
+    },
+    {
+      "event": "balance_after",
+      "balance": {
+        "is_available": true,
+        "balance_infos": [
+          {
+            "currency": "CNY",
+            "total_balance": "25.24",
+            "granted_balance": "0.00",
+            "topped_up_balance": "25.24"
+          }
+        ]
+      },
+      "utc": "2026-12-24T11:55:40.992684+00:00"
+    }
+  ],
+  "balance_before": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "27.25",
+        "granted_balance": "0.00",
+        "topped_up_balance": "27.25"
+      }
+    ]
+  },
+  "balance_after": {
+    "is_available": true,
+    "balance_infos": [
+      {
+        "currency": "CNY",
+        "total_balance": "25.24",
+        "granted_balance": "0.00",
+        "topped_up_balance": "25.24"
+      }
+    ]
+  }
+}

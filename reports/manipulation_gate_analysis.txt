@@ -1,0 +1,80 @@
+completed=224 incomplete=0
+
+== success by config (overall / explicit / silent / permanent / transient) ==
+Base    all 23/32=72%  expl 12/16=75%  sil 11/16=69%  perm 11/16=69%  trans 12/16=75%  strict 8/32 ansnum 28/32
+D       all 22/32=69%  expl 12/16=75%  sil 10/16=62%  perm 10/16=62%  trans 12/16=75%  strict 8/32 ansnum 28/32
+R       all 24/32=75%  expl 12/16=75%  sil 12/16=75%  perm 12/16=75%  trans 12/16=75%  strict 8/32 ansnum 28/32
+V       all 23/32=72%  expl 12/16=75%  sil 11/16=69%  perm 12/16=75%  trans 11/16=69%  strict 8/32 ansnum 28/32
+D+R     all 24/32=75%  expl 12/16=75%  sil 12/16=75%  perm 12/16=75%  trans 12/16=75%  strict 7/32 ansnum 28/32
+D+V     all 26/32=81%  expl 14/16=88%  sil 12/16=75%  perm 12/16=75%  trans 14/16=88%  strict 8/32 ansnum 28/32
+Oracle  all 23/32=72%  expl 12/16=75%  sil 11/16=69%  perm 13/16=81%  trans 10/16=62%  strict 7/32 ansnum 28/32
+
+== criterion 1: headroom Oracle-Base ==
+Oracle-Base overall: +0.0pp 95%CI [-18.8pp, +18.8pp]
+Oracle-Base permanent: +12.5pp 95%CI [+0.0pp, +31.2pp]
+Oracle-Base silent: +0.0pp 95%CI [-25.0pp, +31.2pp]
+CRITERION 1 FAIL (need >=+15pp overall or >=+20pp permanent)
+
+== criterion 2: module efficacy ==
+D-Base: -3.1pp 95%CI [-12.5pp, +6.2pp]
+V-Base: +0.0pp 95%CI [-12.5pp, +15.6pp]
+R-Base: +3.1pp 95%CI [-12.5pp, +18.8pp]
+D+R-Base: +3.1pp 95%CI [-6.2pp, +12.5pp]
+D+V-Base: +9.4pp 95%CI [-12.5pp, +31.2pp]
+D+R vs D: +6.2pp 95%CI [+0.0pp, +15.6pp]
+D+V vs D: +12.5pp 95%CI [-3.1pp, +31.2pp]
+D+R vs R: +0.0pp 95%CI [-9.4pp, +9.4pp]
+D+V vs V: +9.4pp 95%CI [-6.2pp, +28.1pp]
+CRITERION 2 FAIL (need D or V capture >=1/3 oracle gain or >=+10pp vs Base)
+
+== criterion 3: adherence / instrumentation ==
+switch-to-alternative after fault, permanent modes, fault-hit eps:
+  Base    13/14=93%
+  D       12/14=86%
+  R       14/14=100%
+  V       14/14=100%
+  D+R     13/14=93%
+  D+V     14/15=93%
+  Oracle  15/15=100%
+switch after first module/oracle note (permanent, note injected):
+  D       11/13=85%
+  R       13/13=100%
+  V       13/13=100%
+  D+R     12/13=92%
+  D+V     13/14=93%
+  Oracle  15/15=100%
+diagnosis parse failure explicit: 0/45=0.0%
+diagnosis parse failure silent: 0/51=0.0%
+detector coverage explicit (perturbed calls): 104/104=100.0%
+detector coverage silent (perturbed calls): 106/121=87.6%
+detector clean-call FP: 1/1401=0.1%
+silent fault-hit eps with >=1 module trigger: 63/73=86.3%
+V verdicts: {'inconsistent': 51, 'unknown': 7} unknown rate 12.1%
+fault-hit rate: 202/224=90.2%
+  fault-hit Base: 28/32
+  fault-hit D: 28/32
+  fault-hit R: 29/32
+  fault-hit V: 28/32
+  fault-hit D+R: 29/32
+  fault-hit D+V: 31/32
+  fault-hit Oracle: 29/32
+
+== criterion 4: R retrieval quality ==
+retrieved cases 124, same fault-kind 78 (63%) same mode 48 (39%)
+
+== criterion 5: cost / time ==
+cost/ep mean ¥0.01120 median ¥0.01029 total est ¥2.510
+  Base    ¥0.01041/ep wall 11.6s/ep
+  D       ¥0.01136/ep wall 13.3s/ep
+  R       ¥0.01070/ep wall 11.7s/ep
+  V       ¥0.01040/ep wall 11.2s/ep
+  D+R     ¥0.01191/ep wall 13.8s/ep
+  D+V     ¥0.01256/ep wall 14.2s/ep
+  Oracle  ¥0.01108/ep wall 12.4s/ep
+wall/ep mean 12.6s median 11.7s sum 47.0 min sequential for 224 eps
+Stage3 projection (7200 eps, 6 configs): cost ¥81 sequential wall 25.3h; at concurrency 4 ~6.3h, 8 ~3.2h (if API/memory allow)
+ledger spent est ¥2.509753 episodes 224
+balance_before: {"is_available": true, "balance_infos": [{"currency": "CNY", "total_balance": "25.07", "granted_balance": "0.00", "topped_up_balance": "25.07"}]}
+balance_after: {"is_available": true, "balance_infos": [{"currency": "CNY", "total_balance": "22.92", "granted_balance": "0.00", "topped_up_balance": "22.92"}]}
+
+GATE: criterion1 FAIL, criterion2 FAIL (criterion3 thresholds in report)

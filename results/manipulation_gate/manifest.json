@@ -1,0 +1,965 @@
+{
+  "seed": 20261226,
+  "gate_tasks": [
+    "C2_task_034",
+    "C2_task_016",
+    "C2_task_036",
+    "C2_task_028",
+    "C2_task_012",
+    "C2_task_015",
+    "C2_task_010",
+    "C2_task_020"
+  ],
+  "modes": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "configs": [
+    "Base",
+    "D",
+    "R",
+    "V",
+    "D+R",
+    "D+V",
+    "Oracle"
+  ],
+  "units": [
+    "C2_task_034_P1",
+    "C2_task_034_P2",
+    "C2_task_034_P3",
+    "C2_task_034_P4",
+    "C2_task_016_P1",
+    "C2_task_016_P2",
+    "C2_task_016_P3",
+    "C2_task_016_P4",
+    "C2_task_036_P1",
+    "C2_task_036_P2",
+    "C2_task_036_P3",
+    "C2_task_036_P4",
+    "C2_task_028_P1",
+    "C2_task_028_P2",
+    "C2_task_028_P3",
+    "C2_task_028_P4",
+    "C2_task_012_P1",
+    "C2_task_012_P2",
+    "C2_task_012_P3",
+    "C2_task_012_P4",
+    "C2_task_015_P1",
+    "C2_task_015_P2",
+    "C2_task_015_P3",
+    "C2_task_015_P4",
+    "C2_task_010_P1",
+    "C2_task_010_P2",
+    "C2_task_010_P3",
+    "C2_task_010_P4",
+    "C2_task_020_P1",
+    "C2_task_020_P2",
+    "C2_task_020_P3",
+    "C2_task_020_P4"
+  ],
+  "selection_rule": "8 fresh C2 tasks, round-robin sorted corruption_type smallest task_id, excl Stage2 10 + smoke 001/002; x P1-P4; order shuffled seed 20261226",
+  "planned": [
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_028_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_012_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_036_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_010_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_010_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_036_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_010_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_012_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_016_P3",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_020_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P1",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_034_P1",
+      "config": "R"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_012_P1",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_015_P2",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_034_P2",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_015_P3",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_028_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_034_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_016_P4",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_034_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_028_P3",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "D+R"
+    },
+    {
+      "instance_id": "C2_task_012_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "D"
+    },
+    {
+      "instance_id": "C2_task_036_P3",
+      "config": "Oracle"
+    },
+    {
+      "instance_id": "C2_task_028_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P1",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_020_P2",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_020_P1",
+      "config": "V"
+    },
+    {
+      "instance_id": "C2_task_020_P4",
+      "config": "Base"
+    },
+    {
+      "instance_id": "C2_task_010_P2",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_015_P4",
+      "config": "D+V"
+    },
+    {
+      "instance_id": "C2_task_016_P2",
+      "config": "D+V"
+    }
+  ],
+  "budget_cap_cny": 3.0,
+  "stop_new_at_cny": 2.7,
+  "mock": false,
+  "created_utc": "2026-12-24T14:46:41.186944+00:00"
+}
