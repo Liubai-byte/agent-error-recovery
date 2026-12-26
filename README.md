@@ -54,3 +54,45 @@ Model: `deepseek-flash` only, temperature 0.
       -> `reports/manipulation_gate_report.md`,
       design `reports/manipulation_gate_design.md`,
       raw `results/manipulation_gate/`.
+
+## Update 2026-12-26 (model downgrade, trend scans, formal r1)
+
+Plain-language summary for external review:
+
+**Question.** Agent recovery components — D (diagnosis), R (retrieval of past
+cases), V (verification with independent evidence) — are usually stacked
+assuming more is better. We ask whether combinations interfere, and whether
+the answer depends on fault observability: explicit faults (tool errors
+openly) vs silent faults (tool returns plausible but wrong data), crossed
+with transient (retry works) vs permanent (must switch tool).
+
+**Path.** DeepSeek Flash gate failed (Base 72% = Oracle 72%, no headroom).
+Downgraded to Qwen3.5-9B (same model as Sentry): gate passed (Base 31%,
+Oracle 84%). Output-budget sweep: more output tokens buy explicit-fault
+success, not silent-fault success. Implemented a Sentry-style strong baseline
+(selective intervention, diagnosis, playbook retrieval, recovery
+verification; frozen playbook). Trend scans r1/r2 (8 tasks): interaction
+signs flip between replicates = noise at that scale; D+V beat SENTRY both
+times; verification value on silent faults was the most stable signal.
+
+**Formal r1** (200 ToolMaze C2+C3 tasks x 4 fault cells x 7 configs
+Base/D/R/V/D+R/D+V/SENTRY + Oracle once = 6,400 episodes, DeepInfra direct,
+$13.44): verification value +11.0pp on silent faults vs +4.2pp explicit
+(difference +6.8pp, significant); D+V 45.1% vs SENTRY 46.1% (tie; trend-scan
+gap did not replicate); no D x R interference (H1 not supported), weak
+D x V synergy (H2); components roughly additive. SENTRY led on harder C3
+tasks, D+V on C2. Preregistered r2 gate passed (T4 held, D+V within 2pp of
+SENTRY); r2 (~$13.4) pending approval. Concurrency fixed at 16
+(836 eps/h, see harness/CONFIG.md).
+
+**Direction.** Main claim shifting from interference to: recovery value
+depends on fault observability and task complexity; no single configuration
+dominates. Planned system output: composition-interference harness +
+observable-signal configuration-selection rule. Open checks: no-fault
+control, compute-matched baseline, faithful-SENTRY subset, second model
+family. Simplified D/R/V proxies and synthetic benchmark are stated limits.
+
+**Data exclusions in this repo.** results/formal_r1/episodes.jsonl (155MB)
+and results/trend_scan/episodes.jsonl (8.1MB) are excluded for size;
+ledgers, manifests, logs and analysis reports are included. .venv, repos/
+(third-party), data/, PDFs and mock results are excluded via .gitignore.

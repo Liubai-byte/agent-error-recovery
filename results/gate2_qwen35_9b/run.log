@@ -1,0 +1,12 @@
+key_spend_before: {"usage_total": 0.00508464, "budgets": [{"scope": "workspace_default_member", "limit_usd": 1, "spend_usd": 0, "remaining_usd": 1, "resets_at": "2026-12-26T00:00:00.000Z"}, {"scope": "workspace_default_key", "limit_usd": 1, "spend_usd": 0.00508464, "remaining_usd": 0.99491536, "resets_at": "2026-12-26T00:00:00.000Z"}]}
+ledger spent_usd: 0.005085
+[1] C2_task_016_P2 R success=True hit=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} steps=3 calls=3 cost=$0.000575 cum=$0.00566 provider={'DeepInfra'} wall=15.46s
+[2] C2_task_010_P4 R success=False hit=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} steps=5 calls=5 cost=$0.002557 cum=$0.008217 provider={'DeepInfra'} wall=55.49s
+[3] C2_task_028_P2 R success=False hit=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} steps=1 calls=1 cost=$0.00078 cum=$0.008997 provider={'DeepInfra'} wall=43.53s
+[4] C2_task_028_P1 V success=False hit=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} steps=1 calls=1 cost=$0.000624 cum=$0.009621 provider={'DeepInfra'} wall=44.72s
+[5] C2_task_036_P4 Oracle success=True hit=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} steps=7 calls=7 cost=$0.001642 cum=$0.011263 provider={'DeepInfra'} wall=26.43s
+[6] C2_task_020_P4 D success=False hit=True trig={'D': 2, 'R': 0, 'V': 0, 'Oracle': 0} steps=8 calls=10 cost=$0.00216 cum=$0.013423 provider={'DeepInfra'} wall=41.81s
+[7] C2_task_010_P2 D success=False hit=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} steps=5 calls=6 cost=$0.00162 cum=$0.015043 provider={'DeepInfra'} wall=42.06s
+[8] C2_task_010_P3 D+V success=False hit=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} steps=2 calls=3 cost=$0.000651 cum=$0.015694 provider={'DeepInfra'} wall=27.97s
+[9] C2_task_012_P4 V success=False hit=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} steps=3 calls=3 cost=$0.000765 cum=$0.016459 provider={'DeepInfra'} wall=27.41s
+[10] C2_task_028_P4 R success=False hit=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} steps=5 calls=5 cost=$0.001581 cum=$0.01804 provider={'DeepInfra'} wall=39.2s

@@ -1,0 +1,131 @@
+{
+  "spent_usd": 13.438471,
+  "episodes": 6400,
+  "smoke_usd": 0.008078,
+  "events": [
+    {
+      "event": "c3_smoke_4eps",
+      "cost_usd": 0.008078
+    },
+    {
+      "event": "start",
+      "workers": 8,
+      "completed_before": 0,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T16:11:17.577114+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 8,
+      "completed_before": 56,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T16:16:34.036204+00:00"
+    },
+    {
+      "event": "stop_402_429",
+      "status": 429,
+      "utc": "2026-12-25T16:42:11.888151+00:00"
+    },
+    {
+      "event": "stop_402_429",
+      "status": 429,
+      "utc": "2026-12-25T16:42:24.480644+00:00"
+    },
+    {
+      "event": "stop_402_429",
+      "status": 429,
+      "utc": "2026-12-25T16:42:48.224751+00:00"
+    },
+    {
+      "event": "key_spend_after",
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T16:44:05.049839+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 3,
+      "completed_before": 334,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T17:53:28.909673+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 6,
+      "completed_before": 336,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T17:55:31.375542+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 12,
+      "completed_before": 414,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T18:12:35.842583+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 16,
+      "completed_before": 569,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T18:27:45.616820+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 16,
+      "completed_before": 1179,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T19:08:51.682456+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 16,
+      "completed_before": 3326,
+      "playbook_seed_size": 800,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T21:09:32.395704+00:00"
+    },
+    {
+      "event": "key_spend_after",
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T23:21:08.312877+00:00"
+    }
+  ],
+  "wall_s": 7895.9
+}

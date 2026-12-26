@@ -1,0 +1,261 @@
+plan 256 done 0 todo 256 playbook 368 spent $0.0
+key_spend_before: {"usage_total": 0.53693179, "budgets": [{"scope": "workspace_default_member", "limit_usd": 1, "spend_usd": 0, "remaining_usd": 1, "resets_at": "2026-12-26T00:00:00.000Z"}, {"scope": "workspace_default_key", "limit_usd": 1, "spend_usd": 0.53693179, "remaining_usd": 0.46306821, "resets_at": "2026-12-26T00:00:00.000Z"}]}
+[1] C2_task_016_P3 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000496 cum=$0.000496
+[2] C2_task_016_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000408 cum=$0.000904
+[3] C2_task_015_P3 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000527 cum=$0.001431
+[4] C2_task_016_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000498 cum=$0.001929
+[5] C2_task_034_P3 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001596 cum=$0.003525
+[6] C2_task_036_P4 R ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001785 cum=$0.00531
+[7] C2_task_028_P2 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001844 cum=$0.007154
+[8] C2_task_010_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002783 cum=$0.009937
+[9] C2_task_012_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001109 cum=$0.011046
+[10] C2_task_020_P2 D+R ok=False trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.002254 cum=$0.0133
+[11] C2_task_034_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001457 cum=$0.014757
+[12] C2_task_015_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000721 cum=$0.015478
+[13] C2_task_034_P4 D+R ok=True trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.001513 cum=$0.016991
+[14] C2_task_010_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.002497 cum=$0.019488
+[15] C2_task_012_P3 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000801 cum=$0.020289
+[16] C2_task_010_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002409 cum=$0.022698
+[17] C2_task_015_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000471 cum=$0.023169
+[18] C2_task_034_P3 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00123 cum=$0.024399
+[19] C2_task_028_P1 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001571 cum=$0.02597
+[20] C2_task_028_P2 Oracle ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001222 cum=$0.027192
+[21] C2_task_015_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000725 cum=$0.027917
+[22] C2_task_034_P3 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001305 cum=$0.029222
+[23] C2_task_034_P4 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000854 cum=$0.030076
+[24] C2_task_036_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.002099 cum=$0.032175
+[25] C2_task_034_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000898 cum=$0.033073
+[26] C2_task_028_P4 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.004649 cum=$0.037722
+[27] C2_task_010_P4 D+R ok=True trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.002745 cum=$0.040467
+[28] C2_task_012_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001047 cum=$0.041514
+[29] C2_task_020_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001678 cum=$0.043192
+[30] C2_task_028_P3 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002832 cum=$0.046024
+[31] C2_task_010_P3 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001384 cum=$0.047408
+[32] C2_task_020_P4 SENTRY ok=False trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.00194 cum=$0.049348
+[33] C2_task_028_P4 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.002744 cum=$0.052092
+[34] C2_task_034_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001517 cum=$0.053609
+[35] C2_task_034_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001339 cum=$0.054948
+[36] C2_task_012_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001756 cum=$0.056704
+[37] C2_task_016_P3 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000485 cum=$0.057189
+[38] C2_task_036_P4 V ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.00151 cum=$0.058699
+[39] C2_task_020_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001743 cum=$0.060442
+[40] C2_task_034_P3 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001243 cum=$0.061685
+[41] C2_task_010_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001927 cum=$0.063612
+[42] C2_task_028_P1 D+R ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000624 cum=$0.064236
+[43] C2_task_010_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 2, 'Oracle': 0} cost=$0.001583 cum=$0.065819
+[44] C2_task_036_P4 D ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001581 cum=$0.0674
+[45] C2_task_028_P1 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001931 cum=$0.069331
+[46] C2_task_034_P2 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001471 cum=$0.070802
+[47] C2_task_020_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.002442 cum=$0.073244
+[48] C2_task_036_P2 R ok=True trig={'D': 0, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.001856 cum=$0.0751
+[49] C2_task_015_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000666 cum=$0.075766
+[50] C2_task_012_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000818 cum=$0.076584
+[51] C2_task_034_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001324 cum=$0.077908
+[52] C2_task_034_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001362 cum=$0.07927
+[53] C2_task_028_P3 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.00194 cum=$0.08121
+[54] C2_task_034_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000836 cum=$0.082046
+[55] C2_task_016_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000472 cum=$0.082518
+[56] C2_task_028_P3 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001213 cum=$0.083731
+[57] C2_task_036_P2 D+R ok=True trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.00196 cum=$0.085691
+[58] C2_task_036_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002008 cum=$0.087699
+[59] C2_task_028_P4 D+R ok=False trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.002446 cum=$0.090145
+[60] C2_task_036_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001675 cum=$0.09182
+[61] C2_task_012_P2 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000733 cum=$0.092553
+[62] C2_task_015_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000666 cum=$0.093219
+[63] C2_task_036_P4 D+V ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.0017 cum=$0.094919
+[64] C2_task_012_P3 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.0007 cum=$0.095619
+[65] C2_task_020_P3 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001727 cum=$0.097346
+[66] C2_task_020_P3 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001748 cum=$0.099094
+[67] C2_task_016_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000484 cum=$0.099578
+[68] C2_task_012_P2 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001442 cum=$0.10102
+[69] C2_task_010_P2 D ok=False trig={'D': 2, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001353 cum=$0.102373
+[70] C2_task_028_P1 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001142 cum=$0.103515
+[71] C2_task_010_P1 D+V ok=True trig={'D': 2, 'R': 0, 'V': 2, 'Oracle': 0} cost=$0.002111 cum=$0.105626
+[72] C2_task_034_P3 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001605 cum=$0.107231
+[73] C2_task_010_P4 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001928 cum=$0.109159
+[74] C2_task_016_P4 R ok=True trig={'D': 0, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.000638 cum=$0.109797
+[75] C2_task_020_P4 D+V ok=False trig={'D': 2, 'R': 0, 'V': 2, 'Oracle': 0} cost=$0.002451 cum=$0.112248
+[76] C2_task_015_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000696 cum=$0.112944
+[77] C2_task_012_P3 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000757 cum=$0.113701
+[78] C2_task_012_P4 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001436 cum=$0.115137
+[79] C2_task_015_P4 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000773 cum=$0.11591
+[80] C2_task_028_P3 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001609 cum=$0.117519
+[81] C2_task_012_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001726 cum=$0.119245
+[82] C2_task_016_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000513 cum=$0.119758
+[83] C2_task_020_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.00177 cum=$0.121528
+[84] C2_task_015_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000533 cum=$0.122061
+[85] C2_task_036_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001822 cum=$0.123883
+[86] C2_task_034_P4 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00102 cum=$0.124903
+[87] C2_task_028_P1 SENTRY ok=False trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001574 cum=$0.126477
+[88] C2_task_034_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001221 cum=$0.127698
+[89] C2_task_020_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002423 cum=$0.130121
+[90] C2_task_012_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001137 cum=$0.131258
+[91] C2_task_036_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001811 cum=$0.133069
+[92] C2_task_020_P4 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001695 cum=$0.134764
+[93] C2_task_012_P3 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001533 cum=$0.136297
+[94] C2_task_034_P4 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001167 cum=$0.137464
+[95] C2_task_012_P4 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000746 cum=$0.13821
+[96] C2_task_034_P2 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000949 cum=$0.139159
+[97] C2_task_010_P4 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002365 cum=$0.141524
+[98] C2_task_020_P2 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001978 cum=$0.143502
+[99] C2_task_010_P2 R ok=False trig={'D': 0, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.001805 cum=$0.145307
+[100] C2_task_012_P4 D+R ok=False trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.001112 cum=$0.146419
+[101] C2_task_036_P3 D+R ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001518 cum=$0.147937
+[102] C2_task_036_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.003566 cum=$0.151503
+[103] C2_task_036_P3 V ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002128 cum=$0.153631
+[104] C2_task_034_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001029 cum=$0.15466
+[105] C2_task_015_P2 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000716 cum=$0.155376
+[106] C2_task_010_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001703 cum=$0.157079
+[107] C2_task_028_P1 Oracle ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001737 cum=$0.158816
+[108] C2_task_012_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001733 cum=$0.160549
+[109] C2_task_020_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002485 cum=$0.163034
+[110] C2_task_020_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001936 cum=$0.16497
+[111] C2_task_010_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 2, 'Suppressed': 1, 'VerifyRecovery': 1} cost=$0.001608 cum=$0.166578
+[112] C2_task_036_P4 D+R ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.003605 cum=$0.170183
+[113] C2_task_020_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.002136 cum=$0.172319
+[114] C2_task_028_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001817 cum=$0.174136
+[115] C2_task_015_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000714 cum=$0.17485
+[116] C2_task_012_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00104 cum=$0.17589
+[117] C2_task_015_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000698 cum=$0.176588
+[118] C2_task_034_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001064 cum=$0.177652
+[119] C2_task_016_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000495 cum=$0.178147
+[120] C2_task_010_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 2, 'Oracle': 0} cost=$0.00148 cum=$0.179627
+[121] C2_task_036_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001625 cum=$0.181252
+[122] C2_task_010_P3 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 1, 'VerifyRecovery': 0} cost=$0.001791 cum=$0.183043
+[123] C2_task_015_P3 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000751 cum=$0.183794
+[124] C2_task_028_P4 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001117 cum=$0.184911
+[125] C2_task_015_P3 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000765 cum=$0.185676
+[126] C2_task_028_P4 Oracle ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001368 cum=$0.187044
+[127] C2_task_016_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000461 cum=$0.187505
+[128] C2_task_020_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.002549 cum=$0.190054
+[129] C2_task_010_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.00171 cum=$0.191764
+[130] C2_task_020_P4 D+R ok=False trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.001928 cum=$0.193692
+[131] C2_task_015_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000505 cum=$0.194197
+[132] C2_task_012_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001191 cum=$0.195388
+[133] C2_task_015_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000747 cum=$0.196135
+[134] C2_task_034_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001294 cum=$0.197429
+[135] C2_task_034_P4 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001204 cum=$0.198633
+[136] C2_task_036_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002815 cum=$0.201448
+[137] C2_task_034_P2 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00136 cum=$0.202808
+[138] C2_task_028_P2 SENTRY ok=False trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.002145 cum=$0.204953
+[139] C2_task_036_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001553 cum=$0.206506
+[140] C2_task_020_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.002016 cum=$0.208522
+[141] C2_task_028_P2 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001461 cum=$0.209983
+[142] C2_task_020_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002673 cum=$0.212656
+[143] C2_task_010_P3 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001629 cum=$0.214285
+[144] C2_task_020_P3 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001225 cum=$0.21551
+[145] C2_task_012_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001085 cum=$0.216595
+[146] C2_task_010_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001596 cum=$0.218191
+[147] C2_task_012_P2 D ok=True trig={'D': 2, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001032 cum=$0.219223
+[148] C2_task_036_P3 D ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.003268 cum=$0.222491
+[149] C2_task_010_P4 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 1, 'VerifyRecovery': 0} cost=$0.002661 cum=$0.225152
+[150] C2_task_020_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001816 cum=$0.226968
+[151] C2_task_015_P2 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000748 cum=$0.227716
+[152] C2_task_036_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001702 cum=$0.229418
+[153] C2_task_036_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.002052 cum=$0.23147
+[154] C2_task_028_P2 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001773 cum=$0.233243
+[155] C2_task_016_P4 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.00052 cum=$0.233763
+[156] C2_task_010_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001923 cum=$0.235686
+[157] C2_task_015_P2 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000734 cum=$0.23642
+[158] C2_task_016_P3 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000487 cum=$0.236907
+[159] C2_task_010_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00187 cum=$0.238777
+[160] C2_task_036_P2 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001464 cum=$0.240241
+[161] C2_task_036_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001612 cum=$0.241853
+[162] C2_task_016_P2 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000495 cum=$0.242348
+[163] C2_task_028_P3 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 0, 'Suppressed': 0, 'VerifyRecovery': 0} cost=$0.00253 cum=$0.244878
+[164] C2_task_034_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001305 cum=$0.246183
+[165] C2_task_036_P3 R ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001643 cum=$0.247826
+[166] C2_task_015_P3 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000498 cum=$0.248324
+[167] C2_task_012_P2 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000737 cum=$0.249061
+[168] C2_task_012_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001708 cum=$0.250769
+[169] C2_task_015_P4 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 1, 'VerifyRecovery': 0} cost=$0.000483 cum=$0.251252
+[170] C2_task_016_P3 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000342 cum=$0.251594
+[171] C2_task_028_P2 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.00177 cum=$0.253364
+[172] C2_task_016_P4 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000517 cum=$0.253881
+[173] C2_task_020_P3 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.002137 cum=$0.256018
+[174] C2_task_016_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.000497 cum=$0.256515
+[175] C2_task_015_P4 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000778 cum=$0.257293
+[176] C2_task_012_P3 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001064 cum=$0.258357
+[177] C2_task_020_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.00246 cum=$0.260817
+[178] C2_task_028_P1 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001996 cum=$0.262813
+[179] C2_task_036_P2 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001895 cum=$0.264708
+[180] C2_task_015_P3 D ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000721 cum=$0.265429
+[181] C2_task_016_P3 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000493 cum=$0.265922
+[182] C2_task_016_P4 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000548 cum=$0.26647
+[183] C2_task_010_P2 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001649 cum=$0.268119
+[184] C2_task_015_P3 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 1, 'VerifyRecovery': 0} cost=$0.000515 cum=$0.268634
+[185] C2_task_028_P3 Oracle ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001791 cum=$0.270425
+[186] C2_task_036_P3 SENTRY ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 0, 'Suppressed': 0, 'VerifyRecovery': 0} cost=$0.006639 cum=$0.277064
+[187] C2_task_010_P3 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001385 cum=$0.278449
+[188] C2_task_036_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001774 cum=$0.280223
+[189] C2_task_015_P4 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000707 cum=$0.28093
+[190] C2_task_020_P2 SENTRY ok=False trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.002213 cum=$0.283143
+[191] C2_task_016_P2 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000502 cum=$0.283645
+[192] C2_task_015_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000647 cum=$0.284292
+[193] C2_task_036_P1 Oracle ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001347 cum=$0.285639
+[194] C2_task_020_P1 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001105 cum=$0.286744
+[195] C2_task_028_P3 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002229 cum=$0.288973
+[196] C2_task_012_P3 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001063 cum=$0.290036
+[197] C2_task_016_P2 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000494 cum=$0.29053
+[198] C2_task_036_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001561 cum=$0.292091
+[199] C2_task_012_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001012 cum=$0.293103
+[200] C2_task_010_P1 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 0, 'Suppressed': 0, 'VerifyRecovery': 0} cost=$0.000615 cum=$0.293718
+[201] C2_task_020_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002828 cum=$0.296546
+[202] C2_task_034_P4 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001529 cum=$0.298075
+[203] C2_task_010_P4 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001225 cum=$0.2993
+[204] C2_task_016_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000459 cum=$0.299759
+[205] C2_task_012_P2 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.00117 cum=$0.300929
+[206] C2_task_010_P2 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001848 cum=$0.302777
+[207] C2_task_012_P4 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000944 cum=$0.303721
+[208] C2_task_016_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000432 cum=$0.304153
+[209] C2_task_034_P2 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.00123 cum=$0.305383
+[210] C2_task_020_P3 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002099 cum=$0.307482
+[211] C2_task_034_P3 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001071 cum=$0.308553
+[212] C2_task_010_P3 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001691 cum=$0.310244
+[213] C2_task_015_P2 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000696 cum=$0.31094
+[214] C2_task_015_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000694 cum=$0.311634
+[215] C2_task_010_P1 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001639 cum=$0.313273
+[216] C2_task_016_P2 R ok=True trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000509 cum=$0.313782
+[217] C2_task_028_P3 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002407 cum=$0.316189
+[218] C2_task_034_P1 SENTRY ok=True trig={'D': 1, 'R': 1, 'V': 1, 'Oracle': 0, 'SentrySoft': 1, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 0, 'VerifyRecovery': 1} cost=$0.001585 cum=$0.317774
+[219] C2_task_020_P4 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.002277 cum=$0.320051
+[220] C2_task_016_P3 SENTRY ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 1, 'Suppressed': 1, 'VerifyRecovery': 0} cost=$0.000353 cum=$0.320404
+[221] C2_task_016_P4 D+R ok=True trig={'D': 2, 'R': 2, 'V': 0, 'Oracle': 0} cost=$0.000733 cum=$0.321137
+[222] C2_task_016_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000506 cum=$0.321643
+[223] C2_task_012_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001658 cum=$0.323301
+[224] C2_task_036_P3 D+V ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.004679 cum=$0.32798
+[225] C2_task_020_P3 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001637 cum=$0.329617
+[226] C2_task_016_P4 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000537 cum=$0.330154
+[227] C2_task_012_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001111 cum=$0.331265
+[228] C2_task_020_P1 D ok=True trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.002012 cum=$0.333277
+[229] C2_task_015_P2 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000686 cum=$0.333963
+[230] C2_task_036_P4 SENTRY ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0, 'SentrySoft': 0, 'SentryHard': 0, 'NeedCheck': 0, 'Suppressed': 0, 'VerifyRecovery': 0} cost=$0.001734 cum=$0.335697
+[231] C2_task_015_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000816 cum=$0.336513
+[232] C2_task_034_P1 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001024 cum=$0.337537
+[233] C2_task_020_P2 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.00182 cum=$0.339357
+[234] C2_task_016_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000455 cum=$0.339812
+[235] C2_task_034_P2 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000757 cum=$0.340569
+[236] C2_task_016_P4 D ok=False trig={'D': 1, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.000402 cum=$0.340971
+[237] C2_task_010_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001792 cum=$0.342763
+[238] C2_task_015_P2 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000648 cum=$0.343411
+[239] C2_task_016_P4 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.000436 cum=$0.343847
+[240] C2_task_015_P4 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000516 cum=$0.344363
+[241] C2_task_010_P2 D+V ok=True trig={'D': 2, 'R': 0, 'V': 2, 'Oracle': 0} cost=$0.002244 cum=$0.346607
+[242] C2_task_016_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000468 cum=$0.347075
+[243] C2_task_036_P1 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.005697 cum=$0.352772
+[244] C2_task_016_P1 V ok=True trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000454 cum=$0.353226
+[245] C2_task_028_P2 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001341 cum=$0.354567
+[246] C2_task_028_P4 D+V ok=False trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.001283 cum=$0.35585
+[247] C2_task_012_P1 Base ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.001183 cum=$0.357033
+[248] C2_task_028_P2 D+R ok=False trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.003734 cum=$0.360767
+[249] C2_task_015_P1 D+V ok=True trig={'D': 1, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.000688 cum=$0.361455
+[250] C2_task_028_P4 V ok=False trig={'D': 0, 'R': 0, 'V': 1, 'Oracle': 0} cost=$0.002526 cum=$0.363981
+[251] C2_task_012_P4 SENTRY ok=True trig={'D': 2, 'R': 2, 'V': 2, 'Oracle': 0, 'SentrySoft': 2, 'SentryHard': 0, 'NeedCheck': 2, 'Suppressed': 0, 'VerifyRecovery': 2} cost=$0.001541 cum=$0.365522
+[252] C2_task_034_P3 Oracle ok=True trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 1} cost=$0.001371 cum=$0.366893
+[253] C2_task_012_P1 D+R ok=True trig={'D': 1, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.000989 cum=$0.367882
+[254] C2_task_020_P2 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.005283 cum=$0.373165
+[255] C2_task_010_P3 R ok=False trig={'D': 0, 'R': 1, 'V': 0, 'Oracle': 0} cost=$0.001887 cum=$0.375052
+[256] C2_task_028_P1 Base ok=False trig={'D': 0, 'R': 0, 'V': 0, 'Oracle': 0} cost=$0.003721 cum=$0.378773
+outcomes: {'completed': 256}
+key_spend_after: {"usage_total": 0.914936605, "budgets": [{"scope": "workspace_default_member", "limit_usd": 1, "spend_usd": 0, "remaining_usd": 1, "resets_at": "2026-12-26T00:00:00.000Z"}, {"scope": "workspace_default_key", "limit_usd": 1, "spend_usd": 0.914936605, "remaining_usd": 0.08506339500000004, "resets_at": "2026-12-26T00:00:00.000Z"}]}
+ran 256 cum $0.378773 wall 1845.5s

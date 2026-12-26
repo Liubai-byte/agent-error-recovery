@@ -1,0 +1,126 @@
+{
+  "spent_usd": 0.316058,
+  "episodes": 224,
+  "smoke_usd": 0.005085,
+  "events": [
+    {
+      "event": "key_spend_before_smoke",
+      "spend": {
+        "usage_total": 0,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T12:24:51.207558+00:00"
+    },
+    {
+      "event": "key_spend_after_smoke",
+      "spend": {
+        "usage_total": 0.00343254,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.00343254,
+            "remaining_usd": 0.99656746,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T12:26:48.578738+00:00"
+    },
+    {
+      "event": "key_spend_before",
+      "spend": {
+        "usage_total": 0.00508464,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.00508464,
+            "remaining_usd": 0.99491536,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T12:26:57.782297+00:00"
+    },
+    {
+      "event": "parallel_resume",
+      "workers": 6,
+      "completed_before": 10,
+      "spend": {
+        "usage_total": 0.01667846,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.01667846,
+            "remaining_usd": 0.98332154,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T12:33:33.312336+00:00"
+    },
+    {
+      "event": "key_spend_after_parallel",
+      "spend": {
+        "usage_total": 0.40510054,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.40510054,
+            "remaining_usd": 0.5948994599999999,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T12:53:57.843721+00:00"
+    }
+  ],
+  "run_wall_s": 117.4,
+  "parallel_wall_s": 1224.5
+}

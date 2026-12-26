@@ -1,0 +1,43 @@
+{
+  "spent_usd": 0.483307,
+  "episodes": 240,
+  "smoke_usd": 4.4e-05,
+  "events": [
+    {
+      "event": "smoke_thinking_toggle",
+      "cost_usd": 4.4e-05,
+      "note": "off: no reasoning, JSON ok; on: reasoning_content present"
+    },
+    {
+      "event": "start",
+      "workers": 6,
+      "completed_before": 0,
+      "playbook_seed_size": 368,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T15:17:13.466120+00:00"
+    },
+    {
+      "event": "start",
+      "workers": 6,
+      "completed_before": 45,
+      "playbook_seed_size": 368,
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T15:23:56.663916+00:00"
+    },
+    {
+      "event": "key_spend_after",
+      "spend": {
+        "usage_total": null,
+        "note": "deepinfra-direct; ledger only"
+      },
+      "utc": "2026-12-25T15:46:46.682905+00:00"
+    }
+  ],
+  "wall_s": 1370.0
+}

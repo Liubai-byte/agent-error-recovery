@@ -1,0 +1,67 @@
+completed episodes: 224
+overall    Base 10/32=31% | D 15/32=47% | R 16/32=50% | V 20/32=62% | D+R 17/32=53% | D+V 22/32=69% | Oracle 27/32=84%
+explicit   Base 9/16=56% | D 12/16=75% | R 12/16=75% | V 14/16=88% | D+R 10/16=62% | D+V 14/16=88% | Oracle 14/16=88%
+silent     Base 1/16=6% | D 3/16=19% | R 4/16=25% | V 6/16=38% | D+R 7/16=44% | D+V 8/16=50% | Oracle 13/16=81%
+transient  Base 7/16=44% | D 8/16=50% | R 9/16=56% | V 11/16=69% | D+R 10/16=62% | D+V 12/16=75% | Oracle 14/16=88%
+permanent  Base 3/16=19% | D 7/16=44% | R 7/16=44% | V 9/16=56% | D+R 7/16=44% | D+V 10/16=62% | Oracle 13/16=81%
+
+Paired diffs vs Base (pp, cluster-bootstrap 95% CI over 8 tasks):
+  D-Base overall    +15.6pp [+3.1,+28.1] n=32
+  D-Base permanent  +25.0pp [+6.2,+43.8] n=16
+  D-Base silent     +12.5pp [+0.0,+37.5] n=16
+  R-Base overall    +18.8pp [+6.2,+34.4] n=32
+  R-Base permanent  +25.0pp [+6.2,+43.8] n=16
+  R-Base silent     +18.8pp [+0.0,+43.8] n=16
+  V-Base overall    +31.2pp [+18.8,+40.6] n=32
+  V-Base permanent  +37.5pp [+18.8,+50.0] n=16
+  V-Base silent     +31.2pp [+6.2,+56.2] n=16
+  D+R-Base overall    +21.9pp [+12.5,+31.2] n=32
+  D+R-Base permanent  +25.0pp [+6.2,+43.8] n=16
+  D+R-Base silent     +37.5pp [+12.5,+62.5] n=16
+  D+V-Base overall    +37.5pp [+28.1,+46.9] n=32
+  D+V-Base permanent  +43.8pp [+31.2,+50.0] n=16
+  D+V-Base silent     +43.8pp [+18.8,+68.8] n=16
+  Oracle-Base overall    +53.1pp [+31.2,+71.9] n=32
+  Oracle-Base permanent  +62.5pp [+37.5,+87.5] n=16
+  Oracle-Base silent     +75.0pp [+50.0,+93.8] n=16
+
+Exploratory interactions (descriptive only):
+  D+R-D overall +6.2pp [-6.2,+15.6]
+  D+V-D overall +21.9pp [+12.5,+31.2]
+  D+V-V overall +6.2pp [+0.0,+18.8]
+
+Instruments:
+  diagnosis parse failure explicit: 0/52 = 0.0%
+  diagnosis parse failure silent: 0/49 = 0.0%
+  detector coverage explicit (module configs, fault hit): 78/78 = 100.0%
+  detector coverage silent (module configs, fault hit): 67/78 = 85.9%
+  V verdicts: {'unknown': 13, 'inconsistent': 51} unknown 13/64
+  R events: 65
+  Base: fault_hit 30/32, permanent-hit switch 6/15 = 40%
+  D: fault_hit 31/32, permanent-hit switch 9/15 = 60%
+  R: fault_hit 30/32, permanent-hit switch 8/15 = 53%
+  V: fault_hit 31/32, permanent-hit switch 11/16 = 69%
+  D+R: fault_hit 32/32, permanent-hit switch 10/16 = 62%
+  D+V: fault_hit 32/32, permanent-hit switch 12/16 = 75%
+  Oracle: fault_hit 31/32, permanent-hit switch 16/16 = 100%
+  truncated calls 7/1139; total cost $0.3110; mean wall 33.6s/ep
+  call provenance: {('qwen/qwen3.5-9b', 'DeepInfra'): 1139}
+
+Per-task success (all configs, 28 eps/task):
+  C2_task_010: 12/28 Base 0/4 Oracle 4/4
+  C2_task_012: 16/28 Base 1/4 Oracle 4/4
+  C2_task_015: 19/28 Base 2/4 Oracle 4/4
+  C2_task_016: 26/28 Base 2/4 Oracle 4/4
+  C2_task_020: 12/28 Base 1/4 Oracle 3/4
+  C2_task_028: 2/28 Base 0/4 Oracle 0/4
+  C2_task_034: 26/28 Base 3/4 Oracle 4/4
+  C2_task_036: 14/28 Base 1/4 Oracle 4/4
+
+Flash gate comparison (overall):
+  Base: Flash 23/32=72%  Qwen9B 10/32=31%
+  D: Flash 22/32=69%  Qwen9B 15/32=47%
+  R: Flash 24/32=75%  Qwen9B 16/32=50%
+  V: Flash 23/32=72%  Qwen9B 20/32=62%
+  D+R: Flash 24/32=75%  Qwen9B 17/32=53%
+  D+V: Flash 26/32=81%  Qwen9B 22/32=69%
+  Oracle: Flash 23/32=72%  Qwen9B 27/32=84%

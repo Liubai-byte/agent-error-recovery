@@ -1,0 +1,56 @@
+{
+  "spent_usd": 0.378773,
+  "episodes": 256,
+  "events": [
+    {
+      "event": "start",
+      "workers": 6,
+      "completed_before": 0,
+      "playbook_seed_size": 368,
+      "spend": {
+        "usage_total": 0.53693179,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.53693179,
+            "remaining_usd": 0.46306821,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T14:16:52.435025+00:00"
+    },
+    {
+      "event": "key_spend_after",
+      "spend": {
+        "usage_total": 0.914936605,
+        "budgets": [
+          {
+            "scope": "workspace_default_member",
+            "limit_usd": 1,
+            "spend_usd": 0,
+            "remaining_usd": 1,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          },
+          {
+            "scope": "workspace_default_key",
+            "limit_usd": 1,
+            "spend_usd": 0.914936605,
+            "remaining_usd": 0.08506339500000004,
+            "resets_at": "2026-12-26T00:00:00.000Z"
+          }
+        ]
+      },
+      "utc": "2026-12-25T14:47:37.957160+00:00"
+    }
+  ],
+  "wall_s": 1845.5
+}
