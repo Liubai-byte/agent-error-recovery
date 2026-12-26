@@ -92,7 +92,8 @@ observable-signal configuration-selection rule. Open checks: no-fault
 control, compute-matched baseline, faithful-SENTRY subset, second model
 family. Simplified D/R/V proxies and synthetic benchmark are stated limits.
 
-**Data exclusions in this repo.** results/formal_r1/episodes.jsonl (155MB)
-and results/trend_scan/episodes.jsonl (8.1MB) are excluded for size;
+**Data exclusions in this repo.** results/formal_r1/episodes.jsonl (155MB), results/trend_scan/episodes.jsonl
+(8.1MB), results/gate2_qwen35_9b/episodes.jsonl (6.8MB) and
+results/trend_scan_r2/episodes.jsonl (5.8MB, push size limit) are excluded;
 ledgers, manifests, logs and analysis reports are included. .venv, repos/
 (third-party), data/, PDFs and mock results are excluded via .gitignore.
